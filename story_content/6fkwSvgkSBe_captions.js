@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,988%0AKeep%20a%20simple%20log%20of%20every%20request.%0A%0A2%0A00:00:02,988%20--%3E%2000:00:06,269%0AThe%20checklist%20in%20Course%20resources%20has%20one%20ready%20for%20you.%0A"}')

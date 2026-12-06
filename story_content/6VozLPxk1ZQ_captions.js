@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,782%0ALook%20for%20any%20devices%20or%20apps%20you%20don\u0027t%20recognize.%0A%0A2%0A00:00:03,782%20--%3E%2000:00:07,314%0AAnd%20remember,%20signing%20someone%20out%20can%20be%20noticed.%0A"}')

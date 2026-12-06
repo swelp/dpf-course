@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,639%0AYour%20information%20tends%20to%20live%20in%20five%20places.%0A%0A2%0A00:00:03,639%20--%3E%2000:00:06,191%0ASelect%20each%20tab%20to%20take%20a%20closer%20look.%0A"}')

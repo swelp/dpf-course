@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,098%0AOne%20more%20about%20your%20accounts.%0A%0A2%0A00:00:02,098%20--%3E%2000:00:04,833%0AChoose%20an%20answer,%20then%20select%20Submit.%0A"}')

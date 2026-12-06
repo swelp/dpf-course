@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:04,071%0AThese%20four%20checks%20make%20your%20accounts%20much%20harder%20to%20get%20into.%0A%0A2%0A00:00:04,071%20--%3E%2000:00:05,564%0ASelect%20each%20one.%0A"}')

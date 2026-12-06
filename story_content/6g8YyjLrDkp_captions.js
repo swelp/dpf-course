@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,024%0AOnly%20confirm%20what%20a%20site%20already%20shows.%0A%0A2%0A00:00:03,024%20--%3E%2000:00:05,068%0ANever%20give%20it%20anything%20new.%0A"}')

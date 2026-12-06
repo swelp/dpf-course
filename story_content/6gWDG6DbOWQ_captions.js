@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,948%0AGive%20every%20account%20its%20own%20password.%0A%0A2%0A00:00:02,948%20--%3E%2000:00:05,956%0AA%20password%20manager%20can%20do%20the%20remembering%20for%20you.%0A"}')

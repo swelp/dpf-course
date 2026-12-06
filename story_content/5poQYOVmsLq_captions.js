@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,797%0AThere%20are%20four%20ways%20to%20get%20removed,%20and%20you%20can%20mix%20them.%0A%0A2%0A00:00:03,797%20--%3E%2000:00:05,956%0ASelect%20each%20tab%20to%20compare.%0A"}')

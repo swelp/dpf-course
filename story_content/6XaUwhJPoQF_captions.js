@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,663%0AGoogle%20can%20hide%20results%20that%20show%20your%20contact%20details.%0A%0A2%0A00:00:03,663%20--%3E%2000:00:08,046%0ABut%20the%20page%20stays%20on%20the%20original%20site,%20so%20opt%20out%20there%20too.%0A"}')

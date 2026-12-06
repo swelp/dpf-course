@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:04,745%0AA%20passkey%20or%20an%20authenticator%20app%20is%20your%20strongest%20lock.%0A%0A2%0A00:00:04,745%20--%3E%2000:00:07,889%0AText-message%20codes%20help,%20but%20they\u0027re%20weaker.%0A"}')

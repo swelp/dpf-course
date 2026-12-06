@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:04,934%0AThis%20module%20is%20about%20data%20brokers%20and%20people-search%20sites:%20what%20they%20are,%0A%0A2%0A00:00:04,934%20--%3E%2000:00:08,124%0Ahow%20to%20find%20yourself,%20and%20how%20to%20get%20removed.%0A"}')

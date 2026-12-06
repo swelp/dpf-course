@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:01,509%0ATime%20to%20check%20in.%0A%0A2%0A00:00:01,509%20--%3E%2000:00:05,564%0ARead%20the%20question,%20choose%20an%20answer,%20then%20select%20Submit.%0A"}')

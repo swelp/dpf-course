@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:04,391%0AAnything%20you%20share%20on%20a%20family%20plan%20can%20be%20visible%20to%20everyone%20on%20it,%0A%0A2%0A00:00:04,391%20--%3E%2000:00:06,227%0Aincluding%20your%20location.%0A"}')

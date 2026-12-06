@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,340%0ATake%20a%20moment%20with%20these%20safety%20notes.%0A%0A2%0A00:00:02,340%20--%3E%2000:00:07,050%0AThe%20most%20important%20one:%20never%20give%20a%20site%20your%20new%20address.%0A%0A3%0A00:00:07,050%20--%3E%2000:00:09,404%0AWhen%20you\u0027re%20ready,%20select%20Next.%0A"}')

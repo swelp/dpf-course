@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:05,271%0AThis%20module%20is%20about%20your%20data%20footprint:%20what%20counts%20as%20personal%20information,%0A%0A2%0A00:00:05,271%20--%3E%2000:00:06,687%0Aand%20where%20it%20lives.%0A"}')

@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,401%0AIt\u0027s%20free,%20and%20studies%20show%20it%20works%20best.%0A%0A2%0A00:00:03,401%20--%3E%2000:00:06,922%0AThe%20opt-out%20list%20in%20Course%20resources%20tells%20you%20where%20to%20start.%0A"}')

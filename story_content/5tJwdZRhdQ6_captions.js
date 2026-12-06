@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,420%0AEvery%20account%20you%20use%20holds%20a%20piece%20of%20your%20life.%0A%0A2%0A00:00:03,420%20--%3E%2000:00:06,922%0AIf%20someone%20can%20sign%20in%20to%20one,%20they%20may%20see%20a%20lot.%0A"}')

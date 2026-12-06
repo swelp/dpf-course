@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:01,536%0AHere\u0027s%20where%20we\u0027re%20headed.%0A%0A2%0A00:00:01,536%20--%3E%2000:00:05,068%0ALook%20over%20the%20list,%20then%20select%20Next%20when%20you\u0027re%20ready.%0A"}')

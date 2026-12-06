@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:04,871%0AYour%20phone%20has%20built-in%20tools%20to%20see%20who%20can%20view%20your%20location%20and%20accounts.%0A%0A2%0A00:00:04,871%20--%3E%2000:00:07,158%0ASelect%20each%20tab%20to%20learn%20more.%0A"}')

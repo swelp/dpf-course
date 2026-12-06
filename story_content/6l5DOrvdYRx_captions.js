@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,768%0AFor%20anything%20that%20becomes%20a%20record,%20use%20a%20program%20address,%0A%0A2%0A00:00:03,768%20--%3E%2000:00:07,471%0Aa%20PO%20box%20or%20a%20mail%20service%20instead%20of%20your%20home.%0A"}')

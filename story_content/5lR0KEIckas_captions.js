@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,023%0AStart%20with%20the%20big%20brokers.%0A%0A2%0A00:00:02,023%20--%3E%2000:00:03,866%0AThey%20feed%20the%20smaller%20ones.%0A"}')

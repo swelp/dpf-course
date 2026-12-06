@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:04,053%0AThese%20sites%20build%20profiles%20from%20public%20records%20and%20sell%20them,%0A%0A2%0A00:00:04,053%20--%3E%2000:00:05,973%0Aoften%20with%20your%20address.%0A%0A3%0A00:00:05,973%20--%3E%2000:00:08,516%0AMany%20of%20them%20let%20you%20ask%20to%20be%20removed.%0A"}')

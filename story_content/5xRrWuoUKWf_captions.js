@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,832%0ACheck%20who%20can%20see%20your%20posts,%20turn%20off%20location%20tags,%0A%0A2%0A00:00:03,832%20--%3E%2000:00:06,687%0Aand%20ask%20friends%20and%20family%20not%20to%20tag%20you.%0A"}')

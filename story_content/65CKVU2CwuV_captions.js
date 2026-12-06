@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,174%0AThey%20save%20time,%20but%20they%20miss%20a%20lot.%0A%0A2%0A00:00:03,174%20--%3E%2000:00:05,956%0AIf%20you%20use%20one,%20keep%20checking%20for%20yourself.%0A"}')

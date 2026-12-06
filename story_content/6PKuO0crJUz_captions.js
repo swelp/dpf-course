@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,606%0AOn%20Android,%20check%20location%20sharing%20in%20Google%20Maps,%0A%0A2%0A00:00:03,606%20--%3E%2000:00:07,297%0Aand%20see%20which%20devices%20are%20signed%20in%20to%20your%20Google%20Account.%0A%0A3%0A00:00:07,297%20--%3E%2000:00:09,639%0AMenu%20names%20vary%20a%20bit%20by%20phone.%0A"}')

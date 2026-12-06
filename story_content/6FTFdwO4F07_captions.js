@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,529%0ASometimes%20it\u0027s%20the%20people%20around%20you.%0A%0A2%0A00:00:02,529%20--%3E%2000:00:06,348%0AFriends%20and%20family%20can%20share%20your%20information%20without%20meaning%20to.%0A"}')

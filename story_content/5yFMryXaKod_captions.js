@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:03,743%0AHere\u0027s%20how%20to%20make%20opting%20out%20faster%20and%20safer.%0A%0A2%0A00:00:03,743%20--%3E%2000:00:05,407%0ASelect%20each%20step.%0A"}')
