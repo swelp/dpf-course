@@ -1,1 +1,0 @@
-window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:01,476%0AHere\u0027s%20a%20scenario.%0A%0A2%0A00:00:01,476%20--%3E%2000:00:06,113%0ARead%20it%20over,%20pick%20the%20best%20first%20step,%20then%20select%20Submit.%0A"}')

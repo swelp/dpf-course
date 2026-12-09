@@ -1,1 +1,0 @@
-window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:01,791%0ATrue%20or%20false?%0A%0A2%0A00:00:01,791%20--%3E%2000:00:04,598%0AChoose%20an%20answer,%20then%20select%20Submit.%0A"}')

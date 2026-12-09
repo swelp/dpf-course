@@ -1,1 +1,0 @@
-window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,037%0AHere\u0027s%20a%20quick%20practice%20question.%0A%0A2%0A00:00:02,037%20--%3E%2000:00:05,664%0AIt%20isn\u0027t%20scored,%20so%20take%20as%20many%20tries%20as%20you%20like.%0A%0A3%0A00:00:05,664%20--%3E%2000:00:08,359%0APick%20an%20answer,%20then%20select%20Submit.%0A"}')

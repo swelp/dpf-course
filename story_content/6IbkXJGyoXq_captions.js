@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"1%0A00:00:00,000%20--%3E%2000:00:02,140%0AOne%20more%20about%20your%20accounts.%0A%0A2%0A00:00:02,160%20--%3E%2000:00:05,740%0AWhich%20sign-in%20protection%20is%0Astrongest%20for%20most%20people?%0A%0A3%0A00:00:05,920%20--%3E%2000:00:08,672%0AChoose%20an%20answer,%20then%20select%20Submit.%0A"}')
